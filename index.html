@@ -1,0 +1,209 @@
+<!doctype html><html lang="az"><head><meta charset="utf-8"><title>Qədim Azərbaycan Durak</title>
+<meta name="claude:search" content="Durak kart oyunu, bota qarşı. Nar, Buta, Aypara və Qalxan mastlı 36 kartlıq dəst, Asan, Orta və Çətin rejimlər. Xalça rəngli sadə oyun masası.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>
+:root{box-sizing:border-box;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px);height:100%;background:#41678c}
+*{box-sizing:inherit}body{margin:0;height:100%;color:#fff;font:16px system-ui,sans-serif;text-align:center}
+main,#menu{max-width:480px;margin:auto;height:100%;min-height:520px;display:flex;flex-direction:column}
+[hidden]{display:none!important}#menu{justify-content:center;align-items:center;gap:14px;padding:16px}
+#menu h1{margin:0 0 16px;font-size:26px}#menu button{width:min(260px,90%);padding:16px;border:0;border-radius:10px;background:#fff;color:#c0142c;font:bold 20px system-ui}
+button{cursor:pointer;font:inherit}.av{width:58px;height:58px;border-radius:8px;background:#22364b;border:3px solid #e0484f;font-size:32px;line-height:52px;margin:auto;flex:none}
+#top{display:flex;justify-content:space-between;align-items:flex-start;padding:8px}#back{background:none;border:1px solid #fff8;color:#fff;border-radius:8px;padding:4px 10px}
+#bot{display:flex;justify-content:center;min-height:40px;margin-top:4px}#bot .c{width:28px;height:42px;margin-left:-14px}
+#info{position:absolute;left:8px;top:150px;width:80px;height:100px;text-align:left}#info .c{position:absolute;left:14px;top:4px;transform:rotate(90deg)}
+#info .back{left:-8px;transform:none}#info b{position:absolute;left:0;top:-24px}
+main{position:relative}#tab{flex:1;display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-content:center;padding:0 12px 0 90px}
+.c{width:60px;height:88px;background:#fff;border-radius:7px;border:0;padding:0;margin:0;display:block;flex:none;box-shadow:-2px 1px 4px #0005}
+.c svg{width:100%;height:100%;display:block}.back{background:repeating-linear-gradient(45deg,#7c1526 0 4px,#9b2a3c 4px 8px);border:2px solid #fff}
+.pair{position:relative;width:78px;height:112px}.pair .c{position:absolute}.pair .c+.c{left:18px;top:24px}
+#me{display:flex;justify-content:center;align-items:flex-end;padding:14px 6px 0;min-height:126px}#me .c{width:68px;height:100px;margin-left:var(--o,0)}#me .c:first-child{margin:0}
+#me .c.ok{transform:translateY(-12px);border-bottom:4px solid #f2b51d}
+#msg{margin:4px;min-height:22px}#bar{display:flex;gap:10px;align-items:center;background:#eef0f2;padding:8px;min-height:74px}
+#act{flex:1}#act button{width:100%;padding:12px;background:#fff;color:#c0142c;border:1px solid #bbb;border-radius:8px;font-size:22px}
+#bar .av{border-color:#6aaa2a}
+
+:root{background:#173a56}body{font-family:Georgia,serif;background:radial-gradient(ellipse at 50% 42%,#3f7ca6,#245478 55%,#12304a);overflow:hidden}
+#menu h1{font-size:30px;color:#f5d68a;text-shadow:0 2px 6px #0008;margin:0}
+#fan{display:flex;justify-content:center;padding:20px 0}#fan .c{width:74px;height:108px;margin:0 -10px;rotate:var(--a);translate:0 var(--y)}
+#menu button{background:linear-gradient(#fff8e6,#f0d79a);color:#7c1526;border:2px solid #b8892e;box-shadow:0 4px 0 #7a5a1c,0 8px 16px #0005;font-family:Georgia,serif}
+#menu button small{display:block;font-size:13px;font-weight:400;color:#4d3a2a}#menu button:active{translate:0 3px}
+#tab{margin:6px 8px;border:1px solid #f5d68a55;border-radius:50%/30%;box-shadow:inset 0 0 30px #0004}
+#msg{align-self:center;background:#0006;border-radius:20px;padding:4px 14px}
+#bar{background:linear-gradient(#7c1526,#4f0c17);border-top:3px solid #e2bd68}
+#act button{background:linear-gradient(#fff8e6,#f0d79a);color:#7c1526;border:0;font-family:Georgia,serif;font-weight:bold}
+.av{border-radius:50%;border-color:#e2bd68}#bar .av{border-color:#e2bd68}
+.c{box-shadow:0 3px 8px #0007}.back{box-shadow:0 2px 6px #0007;border-color:#e2bd68}
+#menu{overflow:auto;justify-content:safe center;gap:10px}#menu button{flex:none;padding:10px}#menu #jn{width:auto;padding:8px 16px}#fan{padding:12px 0}
+#np button{width:44px!important;display:inline-block;margin:0 3px;font-size:18px!important;background:#0004!important;color:#fff!important;box-shadow:none!important}#np button.on{background:#f0d79a!important;color:#7c1526!important}
+#bot.many{gap:4px;flex-wrap:wrap}.pl{background:#0005;border:2px solid transparent;border-radius:10px;padding:2px 6px;font-size:13px;min-width:62px}.pl b,.pl small{display:block}.pl.a{border-color:#f5d68a}.pl.d{border-color:#ff7b7b}
+#tm{display:inline-block;background:#0007;border-radius:12px;padding:2px 12px;font-weight:bold;visibility:hidden}#tm.low{background:#c0142c}
+main.many #top .av{visibility:hidden}main.many #top{min-height:128px}main.many #tab{padding:36px 62px 36px 84px}
+#bot.many{min-height:0;margin:0}.pl{position:absolute;z-index:2;width:74px;min-width:0}.pl.tl{left:6px;top:52px}.pl.tc{left:calc(50% - 37px);top:40px}.pl.tr{right:6px;top:52px}.pl.bl{left:6px;bottom:262px}.pl.br{right:6px;bottom:262px}
+#vr button{width:auto!important;display:inline-block;margin:0 3px;font-size:16px!important;background:#0004!important;color:#fff!important;box-shadow:none!important}#vr button.on{background:#f0d79a!important;color:#7c1526!important}
+#sl{width:64px;height:92px;border:2px dashed #fff;border-radius:8px;background:none;color:#fff;font-size:30px;align-self:center;padding:0}#sl small{display:block;font-size:12px}#sl.on{background:#f0d79a;color:#7c1526}
+main{min-height:0;height:100%;overflow:hidden}#tab{min-height:0;overflow:auto;align-content:safe center}
+#top,#bot,#msg,#me,#bar,#bar~*{flex:none}
+#tab.full{gap:6px}#tab.full .pair{width:56px;height:84px}#tab.full .c{width:44px;height:65px}#tab.full .pair .c+.c{left:12px;top:19px}#tab.full #sl{width:44px;height:65px;font-size:22px}
+main.many #tab.full{padding-top:6px;padding-bottom:6px}
+@media(max-height:700px){#me{min-height:100px;padding-top:10px}#me .c{width:56px;height:82px}#bar{min-height:58px;padding:4px 8px}#bar .av{width:40px;height:40px;font-size:22px;line-height:34px}#act button{padding:6px;font-size:18px}#msg{margin:2px}main.many #top{min-height:110px}.pl.bl,.pl.br{bottom:200px}}
+#last{font-size:13px;color:#f5d68a;flex:none;min-height:18px}#log{position:absolute;inset:44px 12px 90px;z-index:20;overflow:auto;background:#000e;border-radius:10px;padding:12px;text-align:left;font-size:14px}#log div{padding:4px 0;border-bottom:1px solid #fff2}
+</style></head><body><div id="menu"><h1>Qədim Azərbaycan Durak</h1><div id="fan"></div><div>Oyunçu sayı</div><div id="np"><button class="on" onclick="count(2,this)">2</button><button class="" onclick="count(3,this)">3</button><button class="" onclick="count(4,this)">4</button><button class="" onclick="count(5,this)">5</button><button class="" onclick="count(6,this)">6</button></div><div>Qayda</div><div id="vr"><button class="on" onclick="setTr(0)">Atmalı</button><button onclick="setTr(1)">Ötürməli</button></div><div>Oyun rejimini seçin</div>
+<button onclick="go(0)">Asan<small>Bot rahat oynayır</small></button><button onclick="go(1)">Orta<small>Bot kozırı qoruyur</small></button><button onclick="go(2)">Çətin<small>Bot hesablayıb oynayır</small></button><div>Dostla onlayn</div><button onclick="host()">Otaq yarat</button>
+<div><input id="code" inputmode="numeric" maxlength="4" placeholder="Kod" aria-label="Otaq kodu" style="width:90px;padding:10px;font-size:18px;border-radius:8px;border:0;text-align:center"> <button id="jn" onclick="join()">Qoşul</button></div><div id="note" aria-live="polite"></div></div>
+<main hidden><div id="top"><button id="back" onclick="menu()">Menyu</button><div><div class="av">🤖</div><span id="lv"></span></div><button id="hb" onclick="history_()" style="background:none;border:1px solid #fff8;color:#fff;border-radius:8px;padding:4px 8px">Tarixçə</button></div>
+<div id="bot"></div><div id="info"></div><div id="tab"></div><p id="msg" aria-live="polite"></p><div id="last" aria-live="polite"></div><div><span id="tm"></span></div><div id="log" hidden onclick="this.hidden=true"></div><div id="me"></div>
+<div id="bar"><div id="act"></div><div><div class="av">🙂</div><small id="nm" style="color:#fff">Rəsul</small></div></div></main><script src="https://www.gstatic.com/firebasejs/12.17.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/12.17.0/firebase-firestore-compat.js"></script>
+<script>
+// 1) Firebase-dən aldığınız dəyərləri bura yazın
+const firebaseConfig = {
+  apiKey: "BURAYA",
+  authDomain: "BURAYA",
+  projectId: "BURAYA",
+  appId: "BURAYA"
+};
+</script>
+<script>
+const $=i=>document.getElementById(i),R=['6','7','8','9','10','N','X','Xn','H'],S=['Nar','Buta','Aypara','Qalxan'],L=['Asan','Orta','Çətin'];
+const col=s=>s<2?'#c0142c':'#1a1a1a';
+const P=[
+'<circle cy="1" r="7"/><path d="M-4-4L-5-10L-1-7L0-10L1-7L5-10L4-4Z"/>',
+'<path d="M5-10C-2-9-8-3-7 4C-6 12 7 12 7 4C8-2 1-3 2-7Z"/><circle cy="3" r="2.5" fill="#fff"/>',
+'<path d="M3-9A9.5 9.5 0 1 0 3 9A11 11 0 0 1 3-9Z"/>',
+'<circle r="9.5"/><circle r="6" fill="none" stroke="#fff" stroke-width="1.5"/><circle r="2.2" fill="#fff"/>'];
+const sym=(s,x,y,k)=>`<g transform="translate(${x} ${y}) scale(${k})" fill="${col(s)}">${P[s]}</g>`;
+function face(r,s){const c=col(s),g='#d9a520',d='#2b1b12';let b=r==8?`<path d="M25 58L2 30L14 48L3 50L20 66ZM31 58L54 30L42 48L53 50L36 66Z" fill="${c}"/>`:'';
+if(r==6)b+='<ellipse cx="28" cy="42" rx="14" ry="17" fill="#b5202f"/>';
+b+=`<path d="M10 68Q28 44 46 68Z" fill="${c}"/><circle cx="28" cy="42" r="10" fill="#eec39a"/><path d="M23 40h3M30 40h3M25 47h6" stroke="${d}" stroke-width="1.6"/>`;
+if(r==5)b+=`<ellipse cx="28" cy="29" rx="13" ry="9" fill="${d}"/>`;
+if(r==6)b+=`<path d="M18 36Q28 27 38 36" stroke="${g}" stroke-width="3" fill="none"/>`;
+if(r==7)b+=`<path d="M18 44Q28 66 38 44Q28 51 18 44" fill="${d}"/><path d="M17 34L16 21L23 27L28 18L33 27L40 21L39 34Z" fill="${g}"/>`;
+if(r==8)b+=`<path d="M28 33L18 22M28 33V18M28 33L38 22" stroke="${g}" stroke-width="2.5"/><path d="M18 36Q28 28 38 36Z" fill="${d}"/>`;return b}
+function card(x){const{r,s}=x,c=col(s);let b='';
+if(r>4)b=face(r,s);else{const n=r+6,pos=[[18,24],[38,24],[18,62],[38,62],[18,43],[38,43],[28,33],[28,53],[28,22],[28,66]];
+let p=n==9?[[18,21],[38,21],[18,35],[38,35],[18,51],[38,51],[18,65],[38,65],[28,43]]:n==10?[[18,21],[38,21],[18,35],[38,35],[18,51],[38,51],[18,65],[38,65],[28,28],[28,58]]:pos.slice(0,n);
+b=p.map(([x,y])=>sym(s,x,y,.55)).join('')}
+return `<svg viewBox="0 0 56 82"><g font-size="11" font-weight="bold" fill="${c}"><text x="3" y="11">${R[r]}</text><text x="53" y="79" text-anchor="end">${R[r]}</text></g>${sym(s,49,8,.5)}${sym(s,7,74,.5)}${b}</svg>`}
+const key=x=>x.s+'_'+x.r;
+const el=(x,cl='',k=1)=>`<div class="c ${cl}" ${k?`data-k="${key(x)}"`:''} role="img" aria-label="${S[x.s]} ${R[x.r]}">${card(x)}</div>`;
+let G,lvl=1,T,N=2,np=2;
+const beats=(d,a)=>d.s==a.s?d.r>a.r:d.s==G.t;
+const val=c=>c.r+(c.s==G.t?20:0);
+const low=a=>[...a].sort((x,y)=>val(x)-val(y))[0];
+const any=a=>a[Math.random()*a.length|0];
+const ranks=()=>G.tab.flatMap(p=>p.d?[p.a.r,p.d.r]:[p.a.r]);
+const nx=i=>{const n=G.hand.length;for(let k=1;k<=n;k++){const j=(i+k)%n;if(G.deck.length||G.hand[j].length)return j}return i};
+const def=()=>nx(G.att);
+const attacks=h=>h==def()?[]:!G.tab.length?(h==G.att?G.hand[h]:[]):G.tab.length<G.lim?G.hand[h].filter(c=>ranks().includes(c.r)):[];
+const open=()=>G.tab.find(p=>!p.d);
+const human=h=>h==0||!!online;
+function turn(){if(open()&&!G.take)return -1;if(!G.tab.length)return G.att;const n=G.hand.length,d=def();
+for(let k=0;k<n;k++){const h=(G.att+k)%n;if(h!=d&&!G.pass.includes(h)&&((h==G.att&&human(h))||attacks(h).length))return h}return -2}
+function start(){clearTimeout(T);sig='';dl=0;const D=[];for(let s=0;s<4;s++)for(let r=0;r<9;r++)D.push({r,s});
+for(let i=35;i;i--){const j=Math.random()*(i+1)|0;[D[i],D[j]]=[D[j],D[i]]}
+G={deck:D,trump:D[0],t:D[0].s,hand:Array.from({length:N},()=>[]),tab:[],att:0,take:0,over:'',log:[],pass:[],lim:6,tr,round:0};arrow=0;draw([...Array(N).keys()]);
+const m=G.hand.map(h=>Math.min(99,...h.filter(c=>c.s==G.t).map(c=>c.r)));G.att=m.indexOf(Math.min(...m));G.lim=6;step()}
+function draw(order){for(const h of order)while(G.hand[h].length<6&&G.deck.length)G.hand[h].push(G.deck.pop());G.hand[0].sort((a,b)=>val(a)-val(b))}
+const note=(h,t,c)=>G.log.push([h,t+(c?' '+S[c.s]+' '+R[c.r]:'')]);
+function play(h,c){note(h,h==def()&&open()?S[open().a.s]+' '+R[open().a.r]+' kartını döydü:':'atdı:',c);G.hand[h].splice(G.hand[h].indexOf(c),1);const o=open();if(h==def()&&o)o.d=c;else G.tab.push({a:c});G.pass=[];G.last=h}
+function end(){const d=def(),a=G.att,n=G.hand.length;if(G.take)G.hand[d].push(...G.tab.flatMap(p=>p.d?[p.a,p.d]:[p.a]));
+const took=G.take;note(d,took?'kartları götürdü':'müdafiə etdi, bito');G.round++;arrow=0;G.tab=[];G.take=0;G.pass=[];
+const order=[...Array(n).keys()].map(k=>(a+k)%n).filter(h=>h!=d);draw([...order,d]);
+if(!G.deck.length){const left=G.hand.map((h,i)=>h.length?i:-1).filter(i=>i>=0);if(left.length<2){G.over=left.length?String(left[0]):'d';step();return}}
+G.att=took||!(G.deck.length||G.hand[d].length)?nx(d):d;G.lim=Math.min(6,G.hand[def()].length);step()}
+function done(){G.pass.push(turn())}
+// Botun seçimləri
+function botAttack(h){let o=attacks(h);if(!o.length)return null;const first=!G.tab.length;
+if(lvl==0)return first||Math.random()<.6?any(o):null;
+if(first&&!G.deck.length&&Math.random()<.2)return any(o);
+if(!first)o=o.filter(c=>c.s!=G.t&&(G.take||!G.deck.length||c.r<(lvl==2?5:7)));
+if(!o.length)return null;
+if(lvl==2){const k=c=>G.hand[h].filter(x=>x.r==c.r).length;
+if(!G.deck.length&&G.hand.length==2){const u=o.filter(a=>!G.hand[def()].some(d=>beats(d,a)));if(u.length)return low(u)}
+return o.sort((a,b)=>val(a)-k(a)*1.5-val(b)+k(b)*1.5)[0]}
+return low(o)}
+function botDefend(h,a){const o=G.hand[h].filter(d=>beats(d,a));if(!o.length)return null;
+if(lvl==0)return Math.random()<.15?null:any(o);
+if(lvl==1)return low(o);
+const k=ranks(),c=o.sort((x,y)=>val(x)-(k.includes(x.r)?4:0)-val(y)+(k.includes(y.r)?4:0))[0];
+if(G.deck.length>6&&c.s==G.t&&c.r>4&&G.tab.length<3)return null;return c}
+function step(){const t=G.over?-3:turn();if(t==-2&&online)return end();render();clearTimeout(T);if(t==-2){T=setTimeout(end,2500);return}if(G.over||online)return;
+const d=def();
+if(t==-1){if(d)T=setTimeout(()=>{const x=botTr(d);if(x){move(d,x);return step()}const c=botDefend(d,open().a);if(c)play(d,c);else{G.take=1;G.pass=[]}step()},2500)}
+else if(t>0)T=setTimeout(()=>{const c=botAttack(t);if(c)play(t,c);else G.pass.push(t);step()},2500)}
+function tap(i){const c=G.hand[0][i];if(!legal(c))return;if(def()==0&&canTr(0,c)&&(arrow||!beats(c,open().a)))move(0,c);else if(arrow)return;else play(0,c);step();push()}
+function legal(c){if(G.over||G.wait)return false;const o=open();
+if(def()==0)return !G.take&&!!o&&(beats(c,o.a)||canTr(0,c));
+return turn()==0&&attacks(0).includes(c)}
+const NAMES=['Zaur','Hikmət','Elgün','Nəsir','Ülvi'];
+const who=h=>online?'Dostunuz':NAMES[h-1];
+let tr=0,arrow=0;
+const canTr=(h,c)=>G.tr&&h==def()&&!G.take&&G.tab.length>0&&G.tab.length<6&&G.tab.every(p=>!p.d&&p.a.r==c.r)&&G.hand[nx(h)].length>G.tab.length;
+function move(h,c){note(h,'ötürdü:',c);G.hand[h].splice(G.hand[h].indexOf(c),1);G.tab.push({a:c});G.att=h;G.lim=Math.min(6,G.hand[def()].length);G.pass=[];G.last=h;arrow=0}
+function botTr(h){let o=G.hand[h].filter(c=>canTr(h,c));if(lvl==0)return Math.random()<.5?any(o):null;
+o=o.filter(c=>c.s!=G.t||(lvl==2&&!G.deck.length&&c.r<3));return o.length?low(o):null}
+function setTr(v){tr=v;document.querySelectorAll('#vr button').forEach((b,i)=>b.className=i==v?'on':'')}
+const box=e=>e.getBoundingClientRect();
+function fly(e,f,delay){const t=box(e);e.animate([{translate:`${f.left-t.left}px ${f.top-t.top}px`,scale:.8},{translate:'0px 0px',scale:1}],{duration:450,delay,easing:'cubic-bezier(.25,.8,.3,1)',fill:'backwards'})}
+function snap(){const m=new Map();document.querySelectorAll('[data-k]').forEach(e=>m.set(e.dataset.k,{r:box(e),e,tab:!!e.closest('#tab')}));return{m,n:$('bot').children.length}}
+function motion(old){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+const deck=box($('info')),P=h=>box(G.hand.length>2&&h>0?$('bot').children[h-1]:$('bot')),bot=P(G.hand.length>2?Math.max(1,G.last||1):1),now=new Set();let i=0;
+document.querySelectorAll('[data-k]').forEach(e=>{const k=e.dataset.k,o=old.m.get(k);now.add(k);
+if(o){const t=box(e);if(Math.abs(t.left-o.r.left)+Math.abs(t.top-o.r.top)>2)fly(e,o.r,0)}
+else fly(e,e.closest('#tab')?bot:deck,e.closest('#me')?i++*90:0)});
+const b=[...$('bot').children];b.slice(old.n).forEach((e,j)=>fly(e,deck,j*90));
+old.m.forEach((o,k)=>{if(now.has(k)||!o.tab)return;const g=o.e.cloneNode(true);
+Object.assign(g.style,{position:'fixed',left:o.r.left+'px',top:o.r.top+'px',margin:0,zIndex:9});document.body.append(g);
+const h=G.hand.findIndex((x,i)=>i&&x.some(c=>key(c)==k)),toBot=h>0,bot=toBot?P(h):deck,x=toBot?bot.left+bot.width/2-o.r.left:innerWidth-o.r.left+40,y=toBot?bot.top-o.r.top:0;
+g.animate([{translate:'0px 0px'},{translate:`${x}px ${y}px`,rotate:'25deg',opacity:.4}],{duration:500,easing:'ease-in'}).onfinish=()=>g.remove()})}
+let dl=0,sig='';
+function arm(){const mine=!G.over&&!G.wait&&(def()==0?!!open()&&!G.take:turn()==0);
+const k=mine?[G.tab.length,G.take,G.hand[0].length,!!open(),G.deck.length].join():'';
+if(k!=sig){sig=k;dl=mine?Date.now()+10000:0;clock()}}
+function clock(){const left=dl?Math.max(0,dl-Date.now()):0;$('tm').style.visibility=dl?'visible':'hidden';$('tm').textContent='⏱ '+Math.ceil(left/1000)+' san';$('tm').className=left<4000?'low':''}
+function late(){dl=0;if(def()==0){G.take=1;G.pass=[];step();push()}else if(!G.tab.length)tap(G.hand[0].indexOf(low(G.hand[0].filter(legal))));else{done();step();push()}}
+if(window.addEventListener)setInterval(()=>{if(!dl||!$('menu').hidden)return;if(Date.now()>=dl)late();clock()},250);
+function render(){const old=snap();paint();motion(old);arm()}
+const line=([h,t])=>(online?(h==(me?1:0)?'Siz':'Dostunuz'):h?NAMES[h-1]:'Rəsul')+' '+t;
+function history_(){const b=$('log');b.hidden=!b.hidden;b.innerHTML='<b>Gedişlər (bağlamaq üçün toxunun)</b>'+G.log.slice(-40).reverse().map(x=>'<div>'+line(x)+'</div>').join('')}
+function paint(){const o=open(),n=G.hand.length,d=def(),t=G.over?-3:turn();
+$('lv').textContent=online?'Dost · otaq '+code:(n==2?who(1)+' · ':'')+L[lvl]+' · '+(G.tr?'Ötürməli':'Atmalı');
+$('nm').textContent=online&&me?'Siz':'Rəsul';
+$('bot').className=n>2?'many':'';document.querySelector('main').className='n'+n+(n>2?' many':'');
+$('bot').innerHTML=n==2?G.hand[1].map(()=>'<div class="c back"></div>').join(''):G.hand.slice(1).map((h,i)=>`<div class="pl ${[['tl','tr'],['tl','tc','tr'],['bl','tl','tr','br'],['bl','tl','tc','tr','br']][n-3][i]} ${i+1==d?'d':i+1==G.att?'a':''}">🤖 ${who(i+1)}<b>${h.length} kart</b><small>${i+1==d?(G.take?'götürür':'müdafiə'):i+1==G.att?'hücum':'&nbsp;'}</small></div>`).join('');
+$('info').innerHTML=`<b>${G.deck.length} kart · ${S[G.t]}</b>${el(G.trump,'',G.deck.length)}${G.deck.length>1?'<div class="c back"></div>':''}`;
+$('tab').className=G.tab.length>2?'full':'';
+$('tab').innerHTML=G.tab.map(p=>`<div class="pair">${el(p.a)}${p.d?el(p.d):''}</div>`).join('')+(G.hand[0].some(c=>canTr(0,c))?`<button id="sl" class="${arrow?'on':''}" onclick="arrow=!arrow;render()" aria-label="Ötür">↻<small>Ötür</small></button>`:'');
+$('me').innerHTML=G.hand[0].map((c,i)=>`<button data-k="${key(c)}" class="c ${legal(c)?'ok':''}" aria-label="${S[c.s]} ${R[c.r]}" onclick="tap(${i})">${card(c)}</button>`).join('');
+const m2=G.hand[0].length;$('me').style.setProperty('--o',m2>1?Math.min(-8,(Math.min(innerWidth,480)-12-68*m2)/(m2-1))+'px':'0px');
+let m='',a='';
+if(G.over){m=G.over=='d'?'Heç-heçə!':G.over=='0'?'Siz durak qaldınız.':who(+G.over)+' durak qaldı. Siz xilas oldunuz!';a='<button onclick="start();push()">Yenidən oyna</button>'}
+else if(G.wait)m='Dostunuzu gözləyirik. Otaq kodu: '+code;
+else if(d==0){if(G.take)m='Kartları götürürsünüz…';else if(o){m='Müdafiə olunun.';a='<button onclick="G.take=1;G.pass=[];step();push()">Götürürəm</button>'}else m=who(t)+' düşünür…'}
+else if(t==0){if(!G.tab.length)m='Sizin hücumunuz. Kart seçin.';else{m=G.take?who(d)+' götürür. Əlavə kart ata bilərsiniz.':'Daha kart atın və ya keçin.';a=`<button onclick="done();step();push()">${G.take?'Götürsün':G.att==0?'Bito':'Keç'}</button>`}}
+else m=!G.hand[0].length&&!G.deck.length?'Siz xilas oldunuz. Botlar oynayır…':t==-1?who(d)+' müdafiə olunur…':who(t)+' oynayır…';
+$('last').textContent=G.log.length?line(G.log[G.log.length-1]):'';
+if(t==-2)m='Raund bitir…';
+$('msg').textContent=m;$('act').innerHTML=a}
+$('fan').innerHTML=[0,1,2,3].map((s,i)=>`<div class="c" style="--a:${i*12-18}deg;--y:${[12,0,0,12][i]}px">${card({r:8,s})}</div>`).join('');
+let online=0,me=0,code='',ver=0,off=null,db=null,Q=Promise.resolve();
+const ready=Promise.resolve();
+try{firebase.initializeApp(firebaseConfig);db=firebase.firestore()}catch(e){}
+const say=t=>$('note').textContent=t;
+const flip=g=>me?{...g,hand:[g.hand[1],g.hand[0]],att:1-g.att,over:g.over=='0'?'1':g.over=='1'?'0':g.over}:g;
+const room=()=>db.doc('rooms/'+code);
+function push(){if(!online)return;const d={v:++ver,s:JSON.stringify(flip(G))},r=room();
+Q=Q.then(()=>r.set(d)).catch(()=>{$('msg').textContent='Gediş göndərilmədi. İnterneti yoxlayın.'})}
+function listen(){off=room().onSnapshot(n=>{if(!n.exists)return;const d=n.data();if(d.v<=ver)return;ver=d.v;G=flip(JSON.parse(d.s));G.hand[0].sort((a,b)=>val(a)-val(b));render()},()=>{$('msg').textContent='Bağlantı kəsildi.'})}
+function show(){$('menu').hidden=true;document.querySelector('main').hidden=false}
+async function host(){say('Otaq yaradılır…');await ready;if(!db)return say('Firebase qoşulmayıb. firebaseConfig dəyərlərini yoxlayın.');
+N=2;online=1;me=0;ver=0;code=String(1000+Math.random()*9000|0);
+start();G.wait=1;try{await room().set({v:ver=1,s:JSON.stringify(G)})}catch(e){online=0;return say('Otaq yaradılmadı.')}show();say('');render();listen()}
+async function join(){const c=$('code').value.trim();if(!/^\d{4}$/.test(c))return say('4 rəqəmli kodu yazın.');say('Qoşulur…');await ready;if(!db)return say('Firebase qoşulmayıb. firebaseConfig dəyərlərini yoxlayın.');
+try{const n=await db.doc('rooms/'+c).get();if(!n.exists)return say('Belə otaq tapılmadı.');const d=n.data(),g=JSON.parse(d.s);if(!g.wait)return say('Bu otaq doludur.');
+g.wait=0;await db.doc('rooms/'+c).set({v:d.v+1,s:JSON.stringify(g)});N=2;online=1;me=1;code=c;ver=d.v+1;G=flip(g);show();say('');render();listen()}
+catch(e){say('Qoşulmaq alınmadı. İnterneti və Firebase qaydalarını yoxlayın.')}}
+function count(k,b){np=k;document.querySelectorAll('#np button').forEach(x=>x.className=x==b?'on':'')}
+function go(l){online=0;N=np;lvl=l;$('menu').hidden=true;document.querySelector('main').hidden=false;start()}
+function menu(){clearTimeout(T);sig='';dl=0;if(off)off(),off=null;online=0;$('menu').hidden=false;document.querySelector('main').hidden=true}
+</script></body></html>
